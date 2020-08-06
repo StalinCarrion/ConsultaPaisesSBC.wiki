@@ -7,7 +7,7 @@ _El proyecto es una aplicación movil, que ter permite buscar un pais, y de acue
 
 ## Universidad Técnica Particular de Loja📖
 Profesor:
-* **Phd. Nelson Piedra** 
+* **PhD. Nelson Piedra** 
 
 ### Tecnologías utilizadas📋
 
